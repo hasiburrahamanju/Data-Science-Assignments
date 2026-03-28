@@ -1,0 +1,8 @@
+Name,Course,Marks
+Hasib,Python,82
+Virat,Data Science,65
+Rohit,AI,91
+Rahul,Machine Learning,70
+Ankit,SQL,88
+Dinesh,Cybersecurity,55
+Varun,Python,77
